@@ -70,4 +70,8 @@ titanic_survival_prediction/
 └── .gitignore                          # Ignore files and directories
 ```
 
-url --> [View Project](https://titanic-survival-prediction-dtc.streamlit.app/Home)
+## 🚀 Live Demo
+
+You can view and interact with the live application here:
+
+**[View Project](https://titanic-survival-prediction-dtc.streamlit.app/Home)**
