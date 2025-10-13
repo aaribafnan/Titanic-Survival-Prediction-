@@ -68,3 +68,6 @@ titanic_survival_prediction/
 ├── requirements.txt                    # Dependencies list
 ├── setup.py                            # Optional: package setup file
 └── .gitignore                          # Ignore files and directories
+```
+
+url --> [View Project](https://titanic-survival-prediction-dtc.streamlit.app/Home)
